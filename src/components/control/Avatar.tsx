@@ -93,7 +93,7 @@ export default function Avatar({ animation, ...props }: { animation: string }) {
     Object.values(materials).forEach((material) => {
       material.wireframe = wireframe;
     });
-  }, [wireframe]);
+  }, [wireframe, materials]);
 
   return (
     <group {...props} ref={group} dispose={null}>
